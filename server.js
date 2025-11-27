@@ -1,19 +1,8 @@
-const express = require("express");
-const cors = require("cors");
-const app = express();
-
-app.use(cors({
-  origin: "*",
-  credentials: true
-}));
-
-app.use(express.json());
-
-const dotenv = require('dotenv');
+const dotenv = require("dotenv");
 dotenv.config();
 
-const connectDB = require('./src/config/db');
-const app = require('./src/app');
+const connectDB = require("./src/config/db");
+const app = require("./src/app");   // <-- Only this holds the express instance
 
 const PORT = process.env.PORT || 5000;
 
