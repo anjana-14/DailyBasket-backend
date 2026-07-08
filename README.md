@@ -1,8 +1,3 @@
-Got it — you want a **professional README for the backend repository** of your Daily Basket (Supermarket POS System) project.
-
-Here is a **complete, polished, industry-standard README** you can copy-paste into your backend repo 👇
-
----
 
 # 🧺 Daily Basket — Supermarket Billing & POS Backend (MERN)
 
